@@ -1,6 +1,14 @@
 Changes
 -------
 
+-- 0.8.04.07 - 03/12/26 --
+* Add colour highlighting around the wx.APP button in the Palette.
+* Add colour highlighting around the Designer button in the Editor.
+* Fix BackspaceDedent. (in the Python indented area, one backspace equals an unindent)
+* Removed code that replaced "else" with "if 1". (a relic from ancient Boa history)
+* Auto-dedent of "else", "elif" and similar keywords.
+* more additions to .gitingnore
+
 -- 0.8.04.06 - 17/11/26 --
 * Reinstate Boa Help access.
 * Set pyplot plugin to load by default thereby removing startup error message.
