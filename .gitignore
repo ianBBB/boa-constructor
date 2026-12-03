@@ -3,10 +3,11 @@
 Frame*.py
 App*.py
 notes.txt
-*.pyc
-Config/
+# *.pyc
 *.log
-TestArea/
+
+# Any files generated in the test area
+TestArea/*.*
 
 # Build output directory
 build/
