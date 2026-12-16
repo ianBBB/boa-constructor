@@ -45,16 +45,17 @@ There are **two** approaches to installing Boa Constructor.
 
 A manual installation is where you install Python and wxPython directly on your machine then download and start Boa Constructor. This method is suitable for Windows, selected Linux distros and MacOS. Use this link to get instructions for a [manual installation](#manual-installation)
 
-UV creates a virtual environment, downloads required python and wxPython packages to allow Boa Constructor to run. This method is best on Windows and make for simpler, less technical installation. For instructions on using UV, use this link [Install with UV](#installation-with-uv)
+Alternatively, UV can be used. UV creates a virtual environment, downloads required python and wxPython packages to allow Boa Constructor to run. This method is best on Windows and make for simpler, less technical installation. For instructions on using UV, use this link [Install with UV](#installation-with-uv)
 
 ## Manual Installation
 
-There are three basic steps it get Boa Constructor working. They are;
+There are three basic steps to get Boa Constructor working. They are;
 1. Install Python (version 3.09.1 or better)
 2. Install wxPython (version 4.2.2 or better)
 3. Download Boa Constructor and do final setting up, if needed.
 
 ### Installation - Windows 11
+#### Installing Python
 
 Windows does not come with Python so if you do not have it already, you will need to install it. There are several resources on the internet that describe how to do this. The following is a minimalist explanation. Go to the [python.org](https://www.python.org/) website and select Download from the menu. You will see a box titled "Download For Windows" with a button to start the download. Click it to download Python.
 
@@ -62,6 +63,8 @@ Once the download is complete, double click on it to commence the installation p
 
 <img width="498" alt="python install tick box" src="https://github.com/user-attachments/assets/81af380b-617f-4ad9-8463-e50116295b14">
 
+
+#### Installing wxPython
 To install wxPython, use the *pip* tool. Open a terminal window and use the command;
 >pip install -U wxPython
 
@@ -100,6 +103,7 @@ Installation instructions for Linux (Ubuntu) and Mac coming soon.
 This project is managed with UV - An extremely fast Python package and project manager, written in Rust. 
 
 Go to the root directory of the files you just extracted. Run the appropriate bootstrap script to install UV on your system.
+[__NB__ : On Windows, this must be done in a  Command Prompt window __NOT__ a PowerShell window. Type "cmd" into Search in the Task bar to access a Command Prompt window.]
 - Windows: `bootstrap.bat`
 - Linux / MacOS: `./bootstrap.sh`
 
@@ -124,6 +128,7 @@ sudo dnf install gcc-c++ make pkgconf-pkg-config gtk3-devel webkit2gtk4.1-devel 
 ### Installing/Running Boa Constructor
 #### Simple
 Run the provided script for your platform. 
+[__NB__ : On Windows, this must be done in a  Command Prompt window __NOT__ a PowerShell window. Type "cmd" into Search in the Task bar to access a Command Prompt window.]
 
 - Windows: `run.bat`
 - Linux / MacOS: `./run.sh`
