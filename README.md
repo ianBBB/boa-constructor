@@ -102,7 +102,7 @@ Installation instructions for Linux (Ubuntu) and Mac coming soon.
 ### UV setup.
 This project is managed with UV - An extremely fast Python package and project manager, written in Rust. 
 
-Go to the root directory of the files you just extracted. Run the appropriate bootstrap script to install UV on your system.
+Go to the root directory of the files you just extracted. Run the appropriate bootstrap script to install UV on your system.  
 [__NB__ : On Windows, this must be done in a  Command Prompt window __NOT__ a PowerShell window. Type "cmd" into Search in the Task bar to access a Command Prompt window.]
 - Windows: `bootstrap.bat`
 - Linux / MacOS: `./bootstrap.sh`
@@ -127,7 +127,7 @@ sudo dnf install gcc-c++ make pkgconf-pkg-config gtk3-devel webkit2gtk4.1-devel 
 
 ### Installing/Running Boa Constructor
 #### Simple
-Run the provided script for your platform. 
+Run the provided script for your platform.  
 [__NB__ : On Windows, this must be done in a  Command Prompt window __NOT__ a PowerShell window. Type "cmd" into Search in the Task bar to access a Command Prompt window.]
 
 - Windows: `run.bat`
